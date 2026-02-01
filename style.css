@@ -1,0 +1,117 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap');
+
+body {
+    background: linear-gradient(135deg, #f0f4f8 0%, #d7e1ec 100%); 
+    font-family: 'Cairo', sans-serif;
+    color: #2d3436;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* 2. الهيدر العصري */
+.navbar-custom {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(15px); /* تأثير الزجاج الضبابي */
+    padding: 1rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #4834d4;
+    margin: 0 15px;
+    font-weight: 700;
+    transition: 0.3s;
+    position: relative;
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    width: 0; height: 2px;
+    bottom: -5px; left: 0;
+    background: #686de0;
+    transition: 0.3s;
+}
+
+.nav-links a:hover::after { width: 100%; }
+
+.search-container input {
+    border-radius: 50px;
+    border: 2px solid #efefef;
+    padding: 8px 20px;
+    transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.search-container input:focus {
+    width: 300px;
+    border-color: #686de0;
+    box-shadow: 0 0 15px rgba(104, 109, 224, 0.2);
+    outline: none;
+}
+
+/* 3. تنسيق الكروت الاحترافي */
+.card {
+    border: none !important;
+    border-radius: 24px !important;
+    background: rgba(255, 255, 255, 0.9);
+    transition: all 0.4s ease;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    height: 100%;
+}
+
+.card:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+}
+
+.card-img-top {
+    padding: 12px;
+    border-radius: 30px !important;
+    object-fit: cover;
+    transition: 0.5s ease;
+}
+
+.card:hover .card-img-top {
+    transform: rotate(2deg); /* حركة بسيطة للصورة */
+}
+
+/* 4. تخصيص المجموعات بالألوان العصرية */
+.group-6 .card { background: #ffffff; border: 1px solid rgba(0,0,0,0.03) !important; }
+
+.group-4 .card { background: #fffcf0; border-bottom: 4px solid #f1c40f !important; }
+.group-4 .btn { background: #f1c40f; color: #000; border: none; font-weight: bold; }
+
+.group-3 .card { background: #f0fff4; border-bottom: 4px solid #27ae60 !important; }
+.group-3 .btn { background: #27ae60; color: #fff; border: none; }
+
+.group-2 .card { background: #fff5f5; border-bottom: 4px solid #e74c3c !important; }
+.group-2 .btn { background: linear-gradient(45deg, #e74c3c, #c0392b); color: #fff; border: none; }
+
+/* 5. الأزرار */
+.btn {
+    border-radius: 15px;
+    padding: 10px 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:active { transform: scale(0.95); }
+
+/* 6. التجاوب (Responsiveness) */
+@media (max-width: 1200px) {
+    .row-cols-lg-6 { row-cols: 3 !important; } /* تحويل الـ 6 لـ 3 في الشاشات المتوسطة */
+}
+
+@media (max-width: 768px) {
+    .navbar-custom { flex-direction: column; gap: 15px; }
+    .search-container input { width: 100%; }
+    .section-title { font-size: 1.2rem; text-align: center; }
+}
